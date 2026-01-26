@@ -136,6 +136,18 @@ header {
   margin: 0 auto var(--spacing-lg);
 }
 
+/* Featured section */
+.featured-section {
+  margin-bottom: var(--spacing-xxl);
+}
+
+.featured-card {
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  background: var(--white);
+}
+
 /* Comparison Table */
 .comparison-section {
   margin-bottom: var(--spacing-xxl);
@@ -151,7 +163,7 @@ header {
 .compare-table {
   width: 100%;
   border-collapse: collapse;
-  min-width: 600px;
+  min-width: 700px;
 }
 
 .compare-table th,
