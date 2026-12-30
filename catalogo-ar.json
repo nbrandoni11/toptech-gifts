@@ -13,7 +13,11 @@
           "installments": 12,
           "amount": 14246.3,
           "url": "https://articulo.mercadolibre.com.ar/MLA-1365644899",
-          "verified": false
+          "verified": false,
+          "affiliate": "https://meli.la/1cVbBLM",
+          "affiliateEligible": true,
+          "affiliateEligibilityUntil": "2026-12-31T02:52:38.709593+00:00",
+          "affiliateListing": "MLA-1365644899"
         },
         {
           "seller": "Aguirrezabala Hogar",
@@ -21,7 +25,11 @@
           "installments": 6,
           "amount": 37491.33,
           "url": "https://articulo.mercadolibre.com.ar/MLA-4307976132",
-          "verified": false
+          "verified": false,
+          "affiliate": "https://meli.la/1QiC8jf",
+          "affiliateEligible": true,
+          "affiliateEligibilityUntil": "2026-12-31T02:52:38.709593+00:00",
+          "affiliateListing": "MLA-4307976132"
         }
       ]
     },
@@ -35,7 +43,11 @@
           "seller": "Yuhmak",
           "price": 134683.91,
           "url": "https://articulo.mercadolibre.com.ar/MLA-1557027266",
-          "verified": false
+          "verified": false,
+          "affiliate": "https://meli.la/1N8vcRu",
+          "affiliateEligible": true,
+          "affiliateEligibilityUntil": "2026-12-31T02:52:38.709593+00:00",
+          "affiliateListing": "MLA-1557027266"
         },
         {
           "seller": "PETENATTI HOGAR",
@@ -43,7 +55,11 @@
           "installments": 6,
           "amount": 24499.83,
           "url": "https://articulo.mercadolibre.com.ar/MLA-4043012818",
-          "verified": false
+          "verified": false,
+          "affiliate": "https://meli.la/2GsUXQN",
+          "affiliateEligible": true,
+          "affiliateEligibilityUntil": "2026-12-31T02:52:38.709593+00:00",
+          "affiliateListing": "MLA-4043012818"
         }
       ]
     },
@@ -57,7 +73,11 @@
           "seller": "DRICCO",
           "price": 83748.56,
           "url": "https://articulo.mercadolibre.com.ar/MLA-1500297129",
-          "verified": false
+          "verified": false,
+          "affiliate": "https://meli.la/2oKVxGj",
+          "affiliateEligible": true,
+          "affiliateEligibilityUntil": "2026-12-31T02:52:38.709593+00:00",
+          "affiliateListing": "MLA-1500297129"
         },
         {
           "seller": "DRICCO",
@@ -65,7 +85,11 @@
           "installments": 6,
           "amount": 15503.51,
           "url": "https://articulo.mercadolibre.com.ar/MLA-1649148472",
-          "verified": false
+          "verified": false,
+          "affiliate": "https://meli.la/2ZFGPaz",
+          "affiliateEligible": true,
+          "affiliateEligibilityUntil": "2026-12-31T02:52:38.709593+00:00",
+          "affiliateListing": "MLA-1649148472"
         }
       ]
     }
