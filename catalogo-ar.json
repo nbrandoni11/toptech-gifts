@@ -1,0 +1,73 @@
+{
+  "observedAt": "30/12/2026, 00:02 ART",
+  "items": [
+    {
+      "id": "MLA19728940",
+      "name": "Kärcher K2 Basic Black",
+      "category": "Hidrolavadoras",
+      "spec": "1200 W · 110 bar · 280 L/h",
+      "offers": [
+        {
+          "seller": "Mercado Libre",
+          "price": 170955.61,
+          "installments": 12,
+          "amount": 14246.3,
+          "url": "https://articulo.mercadolibre.com.ar/MLA-1365644899",
+          "verified": false
+        },
+        {
+          "seller": "Aguirrezabala Hogar",
+          "price": 224947.98,
+          "installments": 6,
+          "amount": 37491.33,
+          "url": "https://articulo.mercadolibre.com.ar/MLA-4307976132",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "MLA10140633",
+      "name": "Pelopincho 1030",
+      "category": "Piletas",
+      "spec": "1.500 L · 240 × 155 cm",
+      "offers": [
+        {
+          "seller": "Yuhmak",
+          "price": 134683.91,
+          "url": "https://articulo.mercadolibre.com.ar/MLA-1557027266",
+          "verified": false
+        },
+        {
+          "seller": "PETENATTI HOGAR",
+          "price": 146999,
+          "installments": 6,
+          "amount": 24499.83,
+          "url": "https://articulo.mercadolibre.com.ar/MLA-4043012818",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "MLA16203514",
+      "name": "Liliana VP16P",
+      "category": "Ventiladores",
+      "spec": "De pie · 16 pulgadas · negro",
+      "offers": [
+        {
+          "seller": "DRICCO",
+          "price": 83748.56,
+          "url": "https://articulo.mercadolibre.com.ar/MLA-1500297129",
+          "verified": false
+        },
+        {
+          "seller": "DRICCO",
+          "price": 93021.06,
+          "installments": 6,
+          "amount": 15503.51,
+          "url": "https://articulo.mercadolibre.com.ar/MLA-1649148472",
+          "verified": false
+        }
+      ]
+    }
+  ]
+}
