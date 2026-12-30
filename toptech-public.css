@@ -1,1 +1,13 @@
 body{min-height:100vh}.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.grid .card h3{min-height:44px}.card .go{margin-top:16px}.card img{height:160px}.feature .pair img{height:203px}.feature .tag{color:#475875}.detail .photo{min-height:420px}.offer-cta{display:block;text-align:center;border-radius:11px;border:1px solid #dae1ef;padding:12px;margin-top:8px;font-size:13px;font-weight:800;line-height:1.3;color:#102442;background:#fff}.offer-cta.buy{background:#ffe600;border-color:#ffe600}.offer-cta:hover{border-color:#102442}.detail .cta{border:0}.offer-actions{display:grid;gap:9px;grid-template-columns:1fr 1fr;margin:12px 0}.detail .localpending{margin:9px 0}.source{display:block;margin-top:7px;font-size:12px;color:#52627e}.source a{text-decoration:underline}.catalog-date{margin:8px 0 18px;color:#475875;font-size:13px}.historical .price{font-size:19px}.card .tag{letter-spacing:.9px}.feature .pair a img,.card img,.photo img{color:transparent}.detail .photo{align-items:center;justify-content:center}.detail .photo img{width:100%}.choice img{object-fit:contain}.feature .pair img{max-height:204px}.other-offers{margin-top:22px}.other-offers .offer-line{display:flex;justify-content:space-between;gap:12px;align-items:center;border-top:1px solid #dae1ef;padding:14px 0}.other-offers .offer-line>a{margin:0}.photo .heart{z-index:2}.historical .go{color:#475875}.choice .go{margin-top:12px}.feature .pair a{align-content:start}.choice .tag{font-size:11px}@media(max-width:1060px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:740px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.detail .photo{min-height:0}.feature .pair img{height:120px}.card img{height:115px}.offer-actions{grid-template-columns:1fr}.card .price{font-size:clamp(16px,4.5vw,22px)}.detail .photo img{height:200px}.other-offers .offer-line{flex-wrap:wrap}.detail .offers strong{font-size:clamp(17px,4.8vw,24px)}} 
+
+/* Sistema visual TopTech: compra prioritaria, paleta aprobada. */
+:root{--ink:#12203d;--blue:#12203d;--gray:#475875;--cta-buy:#ffe600;--savings:#065b43}
+h1,h2,h3,.logo{color:var(--ink)}
+.price,.offers strong,.bar b{color:#171717}
+.decision,.sub{color:var(--savings)}
+.market{background:#fff8bb;color:var(--ink)}
+.offers .offer-cta,.offer-cta.buy{display:flex;align-items:center;justify-content:center;min-height:44px;background:var(--cta-buy);border:1px solid var(--cta-buy);color:var(--ink);font-size:14px;font-weight:800}
+.offers .offer-cta:hover,.offer-cta.buy:hover{background:#f5d900;border-color:#f5d900}
+.offer-cta:focus-visible{outline:3px solid #12203d;outline-offset:3px}
+.feature .cta,.seg .on,.categories button[aria-pressed=true]{background:var(--ink);color:#fff}
+.feature .cta:hover{background:#1645d5}
